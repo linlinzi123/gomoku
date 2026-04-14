@@ -1,0 +1,52 @@
+/* 整体容器的样式 */
+.container{
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgb(207, 188, 188);
+    margin: 50px auto;
+    /* 弹性盒布局居中 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(247, 230, 183);
+}
+/* 棋盘格子 */
+.chessboard{
+    width: 92%;
+    height: 92%; 
+    border-collapse:collapse ; /*设置表格行列之间没有间隙*/
+}
+.chessboard td{
+    border: 1px solid black;
+    position: relative;
+}
+/* 棋子的公共样式 */
+.chess{
+    border: 1px solid lightgrey;
+    border-radius: 50%;
+    position: absolute;
+    left: -50%;
+    top: -50%;
+    width: 90%;
+    height: 90%;
+    color: lightgrey;
+    font-size: 12px;
+    font-weight: bold;
+    /* 弹性盒文字居中 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* 白色棋子 */
+.black{
+    background-color: #FFF;
+}
+/* 黑色棋子 */
+.white{
+    background-color: #000;
+}
+/* 获取棋子 */
+.win{
+    border: 1px solid red;
+    box-shadow: 0 0 3px 2px red;
+}
